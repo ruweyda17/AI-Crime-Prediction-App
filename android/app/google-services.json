@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "338089683754",
+    "project_id": "crime-prediction-app-ea7cc",
+    "storage_bucket": "crime-prediction-app-ea7cc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:338089683754:android:e744734f17aa3e2cb54c53",
+        "android_client_info": {
+          "package_name": "com.example.crime_prediction_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_R2yZ_UFMrXxCATF0XxlAISDuBmIViuY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
